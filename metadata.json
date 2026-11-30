@@ -1,0 +1,6 @@
+{
+  "name": "Rent a Wardrobe",
+  "description": "Campus formalwear rental app for students — browse suits, dresses, and shirts, book rental dates, collect on campus, and return with ease.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

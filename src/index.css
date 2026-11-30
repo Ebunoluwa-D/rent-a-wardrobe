@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Lora", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-cream: #F7F5F0;
+  --color-stone: #EAE6DC;
+  --color-charcoal: #222222;
+  --color-sage: #6A7059;
+  --color-muted: #6E6A63;
+  --color-hairline: #DDD9D0;
+  --color-crimson: #9F3A32;
+}
+
+@layer base {
+  html, body {
+    font-family: var(--font-sans);
+    background-color: #F7F5F0;
+    color: #222222;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, .font-editorial {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.striped-booked {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 4px,
+    rgba(110, 106, 99, 0.14) 4px,
+    rgba(110, 106, 99, 0.14) 8px
+  );
+}
+
+/* Hide scrollbars cleanly for horizontal category carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
